@@ -1,0 +1,11 @@
+album_id, title, artist, genre, released_year, times_played
+1, Pinkerton, Weezer, Alternative Rock, 1996, 123
+2, Abbey Road, The Beatles, Pop Rock, 1969, 107
+3, OK Computer, Radiohead, Alternative Rock, 1997, 94
+4, Canción Animal, Soda Stereo, Rock Nacional, 1990, 72
+5, Band On The Run, Wings, Pop, 1973, 51
+6, Outlandos D'Amour, The Police, New Wave, 1984, 47
+7, Tragic Kingdom, No Doubt, Ska, 1995, 32
+8, Vs, Pearl Jam, Grunge, 1993, 115
+9, Amapola del 66, Divididos, Rock Nacional, 2010, 101
+10, The Rise And Fall Of Ziggy Stardust And The Spiders From Mars, David Bowie, Glam Rock, 1972, 115
