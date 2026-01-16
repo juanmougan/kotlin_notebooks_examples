@@ -13,3 +13,6 @@ curl http://universities.hipolabs.com/search\?country\=argentina\&name\=jujuy | 
 ## Resources used
 
 Get the data from a REST endpoint: https://blog.jetbrains.com/idea/2025/04/how-to-use-kotlin-notebooks-for-productive-development/
+
+
+### TODO next investigate this GEO stuff: https://kotlin.github.io/kandy/examples.html#examples-geo
